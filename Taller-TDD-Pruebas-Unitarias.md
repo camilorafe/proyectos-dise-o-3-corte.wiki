@@ -30,15 +30,7 @@ Sobre este proyecto se realiza:
 Una vez configurado el proyecto, se comprueba que todo está correcto ejecutando los comandos de Maven para compilar y correr las pruebas.  
 Cuando la configuración es correcta, Maven muestra un **“BUILD SUCCESS”** y las pruebas de ejemplo se ejecutan sin errores.
 
-> 🖼️ **Aquí debes insertar la captura de pantalla de la tarea realizada**  
-> Es la imagen donde se ve:
-> - el proyecto en Visual Studio Code,
-> - el archivo `pom.xml` abierto,
-> - y en la terminal el comando `mvn clean test` finalizando en verde con el mensaje “BUILD SUCCESS”.
->
-> En Markdown podría verse así (adaptado al nombre y ruta que uses):
->
-> `![Ejecución de pruebas con Maven](images/tdd-mvn-clean-test.png)`
+<img width="1600" height="888" alt="image" src="https://github.com/user-attachments/assets/9a150427-3c55-457c-adcc-36d795a033bd" />
 
 ---
 
@@ -171,4 +163,3 @@ En este taller se aplicaron de forma integrada:
 - **Cobertura de código** como métrica objetiva para evaluar el alcance de las pruebas.
 
 Todo esto orientado a desarrollar un dominio más **confiable**, **entendible** y **fácil de mantener**.
-<img width="1600" height="888" alt="image" src="https://github.com/user-attachments/assets/9a150427-3c55-457c-adcc-36d795a033bd" />
