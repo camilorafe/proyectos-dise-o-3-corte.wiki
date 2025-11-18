@@ -1,6 +1,6 @@
 # Taller de TDD - Pruebas Unitarias
 
-Este taller complementa el trabajo realizado en Docker, pero ahora enfocado en la **calidad del código** mediante **Pruebas Unitarias** y **Desarrollo Guiado por Pruebas (TDD)** sobre una arquitectura de tipo **Clean Architecture**.
+Este taller esta enfocado en la **calidad del código** mediante **Pruebas Unitarias** y **Desarrollo Guiado por Pruebas (TDD)** sobre una arquitectura de tipo **Clean Architecture**.
 
 El objetivo principal es garantizar que las **reglas de negocio** del dominio estén bien definidas, probadas y documentadas, sin depender de frameworks ni de infraestructura externa.
 
