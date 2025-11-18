@@ -1,4 +1,4 @@
-##Taller de Docker
+# Taller de Docker
 
 Este taller presenta el proceso completo para trabajar con Docker: desde la creación de imágenes personalizadas hasta la ejecución de múltiples contenedores con balanceo de carga, finalizando con la publicación de imágenes en Docker Hub.
 El documento resume lo aprendido e incluye espacios donde deben insertarse las capturas de pantalla obtenidas durante la actividad.
@@ -18,7 +18,7 @@ Etiquetar la imagen resultante para su uso local.
 
 Después del proceso de construcción, se verificó que la imagen se había creado correctamente consultando la lista de imágenes con docker images.
 
-##2. Aplicación FriendlyHello (Flask + Redis)
+2. Aplicación FriendlyHello (Flask + Redis)
 
 La aplicación FriendlyHello, desarrollada en Python con Flask, permite:
 
@@ -30,7 +30,7 @@ Conectarse a un servicio Redis para llevar un contador de visitas.
 
 Este ejercicio introduce cómo contenerizar aplicaciones completas con su código y dependencias.
 
-##3. Ejecución con docker run
+3. Ejecución con docker run
 
 Antes de usar Docker Compose, se ejecutó la aplicación con:
 
@@ -43,7 +43,7 @@ Cuando Redis no está disponible, la aplicación muestra un mensaje indicando qu
 
 Esto permite comprender la necesidad de levantar servicios adicionales cuando una app depende de ellos.
 
-##4. Orquestación con Docker Compose
+4. Orquestación con Docker Compose
 
 Para resolver la dependencia con Redis, se utilizó Docker Compose, lo que permitió:
 
@@ -57,7 +57,7 @@ Permitir que la aplicación se comunique con Redis mediante nombre de servicio.
 
 Con ambos contenedores activos, el contador comenzó a incrementarse correctamente.
 
-##5. Balanceo de carga con Traefik
+5. Balanceo de carga con Traefik
 
 Se agregó escalamiento horizontal levantando varias instancias de la app:
 
@@ -71,7 +71,7 @@ Cómo escalar servicios fácilmente con Docker Compose.
 
 Cómo funciona un balanceador real.
 
-##6. Publicación en Docker Hub
+6. Publicación en Docker Hub
 
 La imagen creada fue preparada para su publicación. Los pasos incluyeron:
 
