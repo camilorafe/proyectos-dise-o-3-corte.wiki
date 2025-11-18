@@ -122,3 +122,11 @@ Cómo utilizar Traefik como balanceador.
 Cómo publicar imágenes en Docker Hub.
 
 Docker se consolida como una herramienta esencial para desarrollo moderno, creando entornos consistentes, portables y escalables.
+
+# Imagenes anexas: 
+<img width="1847" height="1024" alt="Captura de pantalla 2025-11-17 213147" src="https://github.com/user-attachments/assets/eefb8802-08e5-4176-a73e-2914cbf9f5b4" />
+<img width="1844" height="1022" alt="Captura de pantalla 2025-11-17 212707" src="https://github.com/user-attachments/assets/a091c76b-531b-422a-99a9-62f3e60b8d1e" />
+<img width="1848" height="1023" alt="Captura de pantalla 2025-11-17 213035" src="https://github.com/user-attachments/assets/2932dd35-5f64-4e9a-9bb1-7f5ed2151d99" />
+<img width="1848" height="1020" alt="Captura de pantalla 2025-11-17 213142" src="https://github.com/user-attachments/assets/ae7b720a-f464-4eb2-886e-85f6e0cc6e0a" />
+<img width="744" height="457" alt="image" src="https://github.com/user-attachments/assets/9dcd95f8-d3ac-4888-92d9-78aed29e63e9" />
+
